@@ -131,7 +131,7 @@ async def _ensure_playlist(user: dict, access: str) -> str:
 
     headers = {"Authorization": f"Bearer {access}"}
     async with httpx.AsyncClient(timeout=15) as c:
-        url = f"{API}/me/playlists?limit=50"
+        url = None  # salta la lettura, crea direttamente
         while url:
             r = await c.get(url, headers=headers)
             r.raise_for_status()
