@@ -42,7 +42,7 @@ FRONTEND_URL = os.environ["FRONTEND_URL"]
 JWT_SECRET = os.environ["APP_JWT_SECRET"]
 MONGO_URL = os.environ.get("MONGO_URL", "mongodb://localhost:27017")
 
-SCOPES = "playlist-modify-private playlist-modify-public"
+SCOPES = "playlist-modify-private playlist-modify-public playlist-read-private"
 PLAYLIST_NAME = "from Instagram"
 AUTH_URL = "https://accounts.spotify.com/authorize"
 TOKEN_URL = "https://accounts.spotify.com/api/token"
